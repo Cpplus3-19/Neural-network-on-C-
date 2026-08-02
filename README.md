@@ -10,5 +10,5 @@
 
 Hi , My name is Maksim. This script simulate a Neural-Network and can solve the XOR problem.
 
-I used and learned from many sources about it , you can find all my explanations of the projects ans links to youtube videos ans maths sites in Summary.
+I used and learned from many sources about it , you can find all my explanations of the projects ans links to youtube videos ans maths sites in Summary that will apeare here soon
 
