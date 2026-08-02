@@ -8,7 +8,8 @@
 
 
 
-Hi , My name is Maksim. This script simulate a Neural-Network and can solve the XOR problem.
+Hi , My name is Maksim. This script simulate a Neural-Network with 2 hidden neurons and can solve the XOR problem.
 
 I used and learned from many sources about it , you can find all my explanations of the projects ans links to youtube videos ans maths sites in Summary that will apeare here soon
 
+P.S you can adjust the weights in the "weights.txt" file , for now they are perfectly afjusted by the Network. You can just set random values and see how it learns
